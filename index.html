@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RBECUAFRUIT | Exportación Internacional</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f5f7f5;color:#222}
+header{position:fixed;top:0;width:100%;background:#0f3d22;color:#fff;padding:15px 5%;display:flex;justify-content:space-between;z-index:1000}
+header nav a{color:#fff;text-decoration:none;margin-left:20px}
+.hero{height:100vh;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url('https://images.unsplash.com/photo-1519096845289-95806ee03a1a?auto=format&fit=crop&w=1600&q=80') center/cover;display:flex;align-items:center;justify-content:center;text-align:center;color:white}
+.hero h1{font-size:4rem}
+.hero p{font-size:1.3rem;margin:15px 0}
+.btn{background:#f4c430;color:#000;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:bold}
+section{padding:90px 8%}
+h2{text-align:center;color:#0f3d22;margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px}
+.card{background:white;border-radius:14px;overflow:hidden;box-shadow:0 3px 12px rgba(0,0,0,.12)}
+.card img{width:100%;height:220px;object-fit:cover}
+.card div{padding:18px}
+.stats{background:#0f3d22;color:white;text-align:center}
+.stats .grid div{padding:20px}
+.num{font-size:3rem;color:#f4c430;font-weight:bold}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+input,textarea{width:100%;padding:12px;margin-bottom:12px}
+button{padding:12px;background:#0f3d22;color:white;border:none}
+footer{background:#0f3d22;color:white;text-align:center;padding:25px}
+.whatsapp{position:fixed;right:20px;bottom:20px;background:#25D366;color:white;padding:16px;border-radius:50%;text-decoration:none;font-size:24px}
+@media(max-width:768px){.contact{grid-template-columns:1fr}.hero h1{font-size:2.5rem}}
+</style>
+</head>
+<body>
+<header>
+<h2>RBECUAFRUIT</h2>
+<nav>
+<a href="#nosotros">Nosotros</a>
+<a href="#catalogo">Catálogo</a>
+<a href="#contacto">Contacto</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>RBECUAFRUIT</h1>
+<p>Exportando Banano y Pitahaya de Ecuador al mundo</p>
+<a class="btn" href="#catalogo">Ver Productos</a>
+</div>
+</section>
+
+<section id="nosotros">
+<h2>Sobre Nosotros</h2>
+<p style="text-align:center;max-width:900px;margin:auto">
+RBECUAFRUIT y su sucursal RBFRUITS se especializan en la distribución y exportación
+de frutas premium ecuatorianas para mercados nacionales e internacionales.
+</p>
+</section>
+
+<section id="catalogo">
+<h2>Catálogo de Exportación</h2>
+<div class="grid">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=1200&q=80">
+<div><h3>Banano Premium</h3><p>Calidad de exportación, selección cuidadosa y empaque profesional.</p></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba?auto=format&fit=crop&w=1200&q=80">
+<div><h3>Pitahaya Premium</h3><p>Fruta fresca ecuatoriana lista para mercados internacionales.</p></div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1550828520-4cb496926fc9?auto=format&fit=crop&w=1200&q=80">
+<div><h3>Piña Premium</h3><p>Piña ecuatoriana fresca, dulce y seleccionada para exportación internacional.</p></div>
+</div>
+
+</div>
+</section>
+
+<section class="stats">
+<h2 style="color:white">Nuestros Alcances</h2>
+<div class="grid">
+<div><div class="num" data-target="15">0</div><p>Países</p></div>
+<div><div class="num" data-target="500">0</div><p>Clientes</p></div>
+<div><div class="num" data-target="1000">0</div><p>Toneladas</p></div>
+</div>
+</section>
+
+<section id="contacto">
+<h2>Contacto y Ubicación</h2>
+<div class="contact">
+<div>
+<input placeholder="Nombre">
+<input placeholder="Correo">
+<textarea rows="6" placeholder="Mensaje"></textarea>
+<button onclick="alert('Gracias por contactarnos')">Enviar</button>
+</div>
+<div>
+<h3>RBECUAFRUIT</h3>
+<p><b>Sucursal:</b> RBFRUITS</p>
+<p><b>Teléfono:</b> 0998268774</p>
+<p><b>Email:</b> renafabrizio@gmail.com</p>
+<p><b>Dirección:</b> Av. Brisas, Machala, Ecuador</p>
+<br>
+<iframe src="https://maps.google.com/maps?q=Machala%20Ecuador&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="250"></iframe>
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 RBECUAFRUIT - Todos los derechos reservados</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/593998268774">☎</a>
+
+<script>
+document.querySelectorAll('.num').forEach(n=>{
+let t=+n.dataset.target,c=0;
+let i=setInterval(()=>{c+=Math.ceil(t/50);if(c>=t){c=t;clearInterval(i)}n.textContent=c;},30);
+});
+</script>
+</body>
+</html>
